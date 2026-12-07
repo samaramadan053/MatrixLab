@@ -1,0 +1,4 @@
+streamlit>=1.39,<1.42
+numpy>=1.21,<1.25
+matplotlib>=3.7,<3.8
+reportlab>=3.6,<5.0
